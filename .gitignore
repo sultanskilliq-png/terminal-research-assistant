@@ -1,0 +1,5 @@
+.env
+for_my_path/
+*.db
+*.txt
+__pycache__/
