@@ -30,5 +30,17 @@ def save_notes(topic,content):
 
     return 'save'
 
-#for test!
-# save_notes('sultan','he is work in gpt company his salary more than half his contry')
+def list_notes(topic=None):
+   
+   conn = create_table()
+   if topic:
+      rows = conn.execute('SELECT topic,content from notes where topic = ? ',(topic,)).fetchall()
+
+   else:
+        
+      rows= conn.execute('SELECT topic,content from notes ').fetchall()
+   conn.close()
+   return rows
+   
+# print([tuple(i)for i in list_notes()]) # for test!
+# print([dict(i)for i in list_notes()])
