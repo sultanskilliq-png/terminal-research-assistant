@@ -3,7 +3,6 @@ from google import genai
 from google.genai import types
 import os
 from cost import count_tokens
-
 load_dotenv()
 clint = genai.Client()
 # for cartin from the if API work!
@@ -12,7 +11,6 @@ clint = genai.Client()
 #     print(key[:3])
 # else:
 #     print('your API WON\'t work')
-
 
 
 def get_tokens(respones):
