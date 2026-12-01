@@ -42,5 +42,5 @@ def list_notes(topic=None):
    conn.close()
    return rows
    
-# print([tuple(i)for i in list_notes()]) # for test!
-# print([dict(i)for i in list_notes()])
+print([tuple(i)for i in list_notes()]) # for test!
+print([dict(i)for i in list_notes()])
