@@ -56,4 +56,4 @@ Notes:
 
 ## AI assistance
 
-I used Claude as a learning assistant: explaining ideas, reviewing code, correcting my English, and suggesting some code. I wrote most of the code myself and tested it.
+I used Claude as a learning assistant: explaining ideas, reviewing code, correcting my English, and suggesting some code.
